@@ -12,7 +12,7 @@ I help businesses take AI from "interesting" to "in production." I've spent 9+ y
 
 Every build keeps a human in the loop where it matters (money, safety, compliance) and checks its output against a hand-labeled answer key.
 
-▶️ **Watch all 10 builds run, step by step:** [AI Build Replays](https://claude.ai/artifact/9miWvcZZ7YbALabTdBhz7D)
+▶️ **Watch all 10 builds run, step by step:** [AI Build Replays](https://ayvalenzuela.github.io/AbnerLearning-Demo/site/)
 
 📂 **All the code:** [AbnerLearning-Demo](https://github.com/ayvalenzuela/AbnerLearning-Demo)
 
